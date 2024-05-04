@@ -4,6 +4,7 @@
 
 - Designed for people who spend a lot of time writing/reading on GitHub
 - Chatting with code and "Writing as Thinking" vs. autocomplete
+- Search vs. Language Transformations
 - Human in the loop vs. AGI
 - You are in control of your own data. Everything is stored locally (chats, API keys, settings)
 - Combine different models and providers in the same chat
